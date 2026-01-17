@@ -1,7 +1,10 @@
 ﻿  Raytracing-in-a-weekend.cpp
+C:\Users\timon\Documents\GitHub\Raytracing-in-a-weekend\camera.h(34,21): warning C4849: OpenMP 'collapse' clause ignored in 'parallel for' directive
+  (compiling source file 'Raytracing-in-a-weekend.cpp')
+  
   Generating code
-  31 of 295 functions (10.5%) were compiled, the rest were copied from previous compilation.
-    30 functions were new in current compilation
-    52 functions had inline decision re-evaluated but remain unchanged
+  1 of 363 functions ( 0.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
   Finished generating code
   Raytracing-in-a-weekend.vcxproj -> C:\Users\timon\Documents\GitHub\Raytracing-in-a-weekend\x64\Release\Raytracing-in-a-weekend.exe
